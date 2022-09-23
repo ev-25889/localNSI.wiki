@@ -1,4 +1,12 @@
 localNSI wiki
+
+# LocalNSI
+Репозиторий для хранения проекта "Передача данных по студентам, учебным планам, дисциплинам, образовательным программам из тандема в гис"
+Содержит два сервиса:
+1. Получение данных от тандема - файл ldnsi работает с библиотекой SQLAlchemy.
+2. Отрпавка данных в Гис - файл gisscocconnect 
+
+
 ### Обновление таблиц "discipline" (RootRegistryElement), "eduprogram" (EducationLevelHighschool): 
 Таблица "discipline" (RootRegistryElement):
 
